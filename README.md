@@ -914,4 +914,6 @@ pip install binascii email email.charset email.contentmanager email.encoders ema
 
 ## الرخصة
 
-PSF-2.0. المكتبة دي مكتوبة لـ APL، وAPL نفسها مبنية على Python ومرخّصة بنفس رخصة Python.
+كود الربط والكلمات العربية هنا ملك APL ومترخّص PSF-2.0، زي APL وبايثون.
+
+المكتبة بتستدعي binascii، email، email.charset، email.contentmanager، email.encoders، email.errors، email.header، email.headerregistry، email.message، email.mime.application، email.mime.audio، email.mime.base، email.mime.image، email.mime.message، email.mime.multipart، email.mime.nonmultipart، email.mime.text، email.parser، email.policy، email.utils، ftplib، http، http.client، http.cookiejar، http.cookies، http.server، imaplib، ipaddress، mimetypes، netrc، poplib، quopri، select، selectors، smtplib، socket، socketserver، ssl، struct، urllib.request، uu، webbrowser، xmlrpc.client، xmlrpc.server، zlib، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
