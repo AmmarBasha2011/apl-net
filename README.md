@@ -1,6 +1,6 @@
 # مكتبة net للغة APL
 
-كلمات عربية للغة APL تلف binascii, email, email.charset, email.contentmanager, email.encoders, email.errors, email.header, email.headerregistry, email.message, email.mime.application, email.mime.audio, email.mime.base, email.mime.image, email.mime.message, email.mime.multipart, email.mime.nonmultipart, email.mime.text, email.parser, email.policy, email.utils, ftplib, http, http.client, http.cookiejar, http.cookies, http.server, imaplib, ipaddress, mimetypes, netrc, poplib, quopri, select, selectors, smtplib, socket, socketserver, ssl, struct, urllib.request, uu, webbrowser, xmlrpc.client, xmlrpc.server, zlib.
+كلمات عربية للغة APL تلف binascii, email, ftplib, http, imaplib, ipaddress, mimetypes, netrc, poplib, quopri, select, selectors, smtplib, socket, socketserver, ssl, struct, urllib, uu, webbrowser, xmlrpc, zlib.
 
 ## التثبيت
 
@@ -16,7 +16,7 @@
 
 ## الاستخدام
 
-المكتبة بتلف حزمة Python اسمها binascii، email، email.charset، email.contentmanager، email.encoders، email.errors، email.header، email.headerregistry، email.message، email.mime.application، email.mime.audio، email.mime.base، email.mime.image، email.mime.message، email.mime.multipart، email.mime.nonmultipart، email.mime.text، email.parser، email.policy، email.utils، ftplib، http، http.client، http.cookiejar، http.cookies، http.server، imaplib، ipaddress، mimetypes، netrc، poplib، quopri، select، selectors، smtplib، socket، socketserver، ssl، struct، urllib.request، uu، webbrowser، xmlrpc.client، xmlrpc.server، zlib، فلازم تكون متسطبة:
+المكتبة بتلف حزمة Python اسمها binascii، email، ftplib، http، imaplib، ipaddress، mimetypes، netrc، poplib، quopri، select، selectors، smtplib، socket، socketserver، ssl، struct، urllib، uu، webbrowser، xmlrpc، zlib، فلازم تكون متسطبة:
 
 ```
 pip install binascii email email.charset email.contentmanager email.encoders email.errors email.header email.headerregistry email.message email.mime.application email.mime.audio email.mime.base email.mime.image email.mime.message email.mime.multipart email.mime.nonmultipart email.mime.text email.parser email.policy email.utils ftplib http http.client http.cookiejar http.cookies http.server imaplib ipaddress mimetypes netrc poplib quopri select selectors smtplib socket socketserver ssl struct urllib.request uu webbrowser xmlrpc.client xmlrpc.server zlib
@@ -916,4 +916,4 @@ pip install binascii email email.charset email.contentmanager email.encoders ema
 
 كود الربط والكلمات العربية هنا ملك APL ومترخّص PSF-2.0، زي APL وبايثون.
 
-المكتبة بتستدعي binascii، email، email.charset، email.contentmanager، email.encoders، email.errors، email.header، email.headerregistry، email.message، email.mime.application، email.mime.audio، email.mime.base، email.mime.image، email.mime.message، email.mime.multipart، email.mime.nonmultipart، email.mime.text، email.parser، email.policy، email.utils، ftplib، http، http.client، http.cookiejar، http.cookies، http.server، imaplib، ipaddress، mimetypes، netrc، poplib، quopri، select، selectors، smtplib، socket، socketserver، ssl، struct، urllib.request، uu، webbrowser، xmlrpc.client، xmlrpc.server، zlib، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
+المكتبة بتستدعي binascii، email، ftplib، http، imaplib، ipaddress، mimetypes، netrc، poplib، quopri، select، selectors، smtplib، socket، socketserver، ssl، struct، urllib، uu، webbrowser، xmlrpc، zlib، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
