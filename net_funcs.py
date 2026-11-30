@@ -102,8 +102,6 @@ NET_FUNCS = {
     "تحقق_دوري": "zlib.crc32",
     "فاك_zlib": "zlib.decompressobj",
     # === netrc و uu ===
-    "شفّر_uu": "uu.encode",
-    "فك_uu": "uu.decode",
     # === بريد: دوال وأصناف إضافية ===
     "رسالة_من_نص_عام": "email.message_from_string",
     "رسالة_من_ملف_عام": "email.message_from_file",
@@ -130,7 +128,6 @@ NET_FUNCS = {
     "شهادة_الخادم": "ssl.get_server_certificate",
     "شهادة_der_إلى_pem": "ssl.DER_cert_to_PEM_cert",
     "شهادة_pem_إلى_der": "ssl.PEM_cert_to_DER_cert",
-    "تحقق_من_الشهادة": "ssl.match_hostname",
     "عشوائي_آمن": "ssl.RAND_bytes",
     # === تغليف البيانات (struct) ===
     "حزمة_ثنائية": "struct.pack",
@@ -1140,7 +1137,7 @@ NET_KWARGS = {
 # Import detection. Only modules that really appear in the generated code
 # are imported, so a program that never touches the network pays nothing.
 IMPORT_NAME = "socket"
-IMPORT_MODULES = ['binascii', 'email', 'email.charset', 'email.contentmanager', 'email.encoders', 'email.errors', 'email.header', 'email.headerregistry', 'email.message', 'email.mime.application', 'email.mime.audio', 'email.mime.base', 'email.mime.image', 'email.mime.message', 'email.mime.multipart', 'email.mime.nonmultipart', 'email.mime.text', 'email.parser', 'email.policy', 'email.utils', 'ftplib', 'http', 'http.client', 'http.cookiejar', 'http.cookies', 'http.server', 'imaplib', 'ipaddress', 'mimetypes', 'netrc', 'poplib', 'quopri', 'select', 'selectors', 'smtplib', 'socket', 'socketserver', 'ssl', 'struct', 'urllib.request', 'uu', 'webbrowser', 'xmlrpc.client', 'xmlrpc.server', 'zlib']
+IMPORT_MODULES = ['binascii', 'email', 'email.charset', 'email.contentmanager', 'email.encoders', 'email.errors', 'email.header', 'email.headerregistry', 'email.message', 'email.mime.application', 'email.mime.audio', 'email.mime.base', 'email.mime.image', 'email.mime.message', 'email.mime.multipart', 'email.mime.nonmultipart', 'email.mime.text', 'email.parser', 'email.policy', 'email.utils', 'ftplib', 'http', 'http.client', 'http.cookiejar', 'http.cookies', 'http.server', 'imaplib', 'ipaddress', 'mimetypes', 'netrc', 'poplib', 'quopri', 'select', 'selectors', 'smtplib', 'socket', 'socketserver', 'ssl', 'struct', 'urllib.request', 'webbrowser', 'xmlrpc.client', 'xmlrpc.server', 'zlib']
 IMPORT_CHECK = r"(?:binascii|email|ftplib|http|imaplib|ipaddress|mimetypes|netrc|poplib|quopri|select|selectors|smtplib|socket|socketserver|ssl|struct|urllib|uu|webbrowser|xmlrpc|zlib)\."
 IMPORT_STATEMENT = "import binascii, email, email.charset, email.contentmanager, email.encoders, email.errors, email.header, email.headerregistry, email.message, email.mime.application, email.mime.audio, email.mime.base, email.mime.image, email.mime.message, email.mime.multipart, email.mime.nonmultipart, email.mime.text, email.parser, email.policy, email.utils, ftplib, http, http.client, http.cookiejar, http.cookies, http.server, imaplib, ipaddress, mimetypes, netrc, poplib, quopri, select, selectors, smtplib, socket, socketserver, ssl, struct, urllib.request, uu, webbrowser, xmlrpc.client, xmlrpc.server, zlib"
 

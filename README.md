@@ -79,8 +79,6 @@ pip install binascii email email.charset email.contentmanager email.encoders ema
 | `فك_zlib` | `zlib.decompress` | دالة |
 | `تحقق_دوري` | `zlib.crc32` | دالة |
 | `فاك_zlib` | `zlib.decompressobj` | دالة |
-| `شفّر_uu` | `uu.encode` | دالة |
-| `فك_uu` | `uu.decode` | دالة |
 | `رسالة_من_نص_عام` | `email.message_from_string` | دالة |
 | `رسالة_من_ملف_عام` | `email.message_from_file` | دالة |
 | `رأس_نقل_المحتوى` | `email.headerregistry.ContentTransferEncodingHeader` | دالة |
@@ -100,7 +98,6 @@ pip install binascii email email.charset email.contentmanager email.encoders ema
 | `شهادة_الخادم` | `ssl.get_server_certificate` | دالة |
 | `شهادة_der_إلى_pem` | `ssl.DER_cert_to_PEM_cert` | دالة |
 | `شهادة_pem_إلى_der` | `ssl.PEM_cert_to_DER_cert` | دالة |
-| `تحقق_من_الشهادة` | `ssl.match_hostname` | دالة |
 | `عشوائي_آمن` | `ssl.RAND_bytes` | دالة |
 | `حزمة_ثنائية` | `struct.pack` | دالة |
 | `فك_حزمة_ثنائية` | `struct.unpack` | دالة |
