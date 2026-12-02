@@ -132,6 +132,10 @@ pip install binascii email email.charset email.contentmanager email.encoders ema
 | `رسالة_من_نص` | `email.parser.Parser` | دالة |
 | `عميل_imap` | `imaplib.IMAP4` | دالة |
 | `عميل_imap_آمن` | `imaplib.IMAP4_SSL` | دالة |
+| `عميل_pop3` | `poplib.POP3` | دالة |
+| `عميل_pop3_آمن` | `poplib.POP3_SSL` | دالة |
+| `عميل_ftp` | `ftplib.FTP` | دالة |
+| `عميل_ftp_آمن` | `ftplib.FTP_TLS` | دالة |
 | `نوع_الملف_من_الاسم` | `mimetypes.guess_type` | دالة |
 | `سجّل_نوعاً` | `mimetypes.add_type` | دالة |
 | `خمّن_كل_الأنواع` | `mimetypes.guess_all_extensions` | دالة |
@@ -903,6 +907,7 @@ pip install binascii email email.charset email.contentmanager email.encoders ema
 | `ملف_المرفق` | `filename` | ثابت |
 | `معرّف_المحتوى` | `cid` | ثابت |
 | `عميل_smtp` | `smtplib.SMTP` | دالة |
+| `عميل_smtp_آمن` | `smtplib.SMTP_SSL` | دالة |
 
 ## الملفات
 

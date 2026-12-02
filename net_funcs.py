@@ -173,7 +173,11 @@ NET_FUNCS = {
     # === قراءة البريد IMAP4 ===
     "عميل_imap": "imaplib.IMAP4",
     "عميل_imap_آمن": "imaplib.IMAP4_SSL",
+    "عميل_pop3": "poplib.POP3",
+    "عميل_pop3_آمن": "poplib.POP3_SSL",
     # === نقل الملفات FTP ===
+    "عميل_ftp": "ftplib.FTP",
+    "عميل_ftp_آمن": "ftplib.FTP_TLS",
     # === أنواع الملفات والمتصفح ===
     "نوع_الملف_من_الاسم": "mimetypes.guess_type",
     "سجّل_نوعاً": "mimetypes.add_type",
@@ -197,6 +201,7 @@ NET_FUNCS = {
     "شفّر_نص_قديم": "quopri.encodestring",
     "فك_نص_قديم": "quopri.decodestring",
     "عميل_smtp": "smtplib.SMTP",
+    "عميل_smtp_آمن": "smtplib.SMTP_SSL",
 }
 
 # دوال الكائن: تُستخدم بعد نقطة
