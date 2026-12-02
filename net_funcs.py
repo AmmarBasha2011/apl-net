@@ -196,6 +196,7 @@ NET_FUNCS = {
     "تحقق_من_سلامة": "binascii.crc32",
     "شفّر_نص_قديم": "quopri.encodestring",
     "فك_نص_قديم": "quopri.decodestring",
+    "عميل_smtp": "smtplib.SMTP",
 }
 
 # دوال الكائن: تُستخدم بعد نقطة
