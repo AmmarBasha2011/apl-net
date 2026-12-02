@@ -902,6 +902,7 @@ pip install binascii email email.charset email.contentmanager email.encoders ema
 | `إزاحة_المحتوى` | `disposition` | ثابت |
 | `ملف_المرفق` | `filename` | ثابت |
 | `معرّف_المحتوى` | `cid` | ثابت |
+| `عميل_smtp` | `smtplib.SMTP` | دالة |
 
 ## الملفات
 
